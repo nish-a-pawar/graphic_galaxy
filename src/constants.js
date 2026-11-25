@@ -259,6 +259,16 @@ export const PACKAGING_PROJECTS = [
     category: "Bag Design",
     alt: "Shopping carry bag design for retail branding of a clothing store in sangli ",
   },
+     {
+    id: "b10",
+    image:
+      " https://res.cloudinary.com/daxfbjcpc/image/upload/v1795592493/wedding-return-gift-bag-design-and-print-in-sangli_svn3te.webp",
+    title: "Wedding Return Gift Bag Design",
+    category: "Bag Design",
+    alt: "Wedding return gift bag design for wedding function in karnataka" 
+   }
+    
+    ,
 
   {
     id: "box1",
@@ -877,6 +887,32 @@ export const SIGNAGE_PROJECTS = [
     title: "House Nameplate",
     category: "Signage Design",
     alt: "best signage design in sangli",
+  },
+
+  {
+    id: "sg9",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1795592755/welcome-board-for-engagement-and-sangeet_quxevb.webp",
+    title: "Wedding Sign Board",
+    category: "Signage Design",
+    alt: "Custom sangeet Sign Board design  in Sangli",
+  },
+
+   {
+    id: "sg10",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1795592765/welcome-board-for-mehendi_qz0e8d.webp",
+    title: "Wedding Sign Board",
+    category: "Signage Design",
+    alt: "Custom Mehendi Sign Board design  in Sangli",
+  },
+     {
+    id: "sg11",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1795592773/welcome-board-for-wedding_sqjqbo.webp",
+    title: "Wedding Sign Board",
+    category: "Signage Design",
+    alt: "Custom Sangeet Sign Board design  in Sangli",
   },
 ];
 

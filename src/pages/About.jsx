@@ -4,7 +4,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar  from '../components/Navbar';
 import Footer  from '../components/Footer';
 import CTA     from '../components/CTA';
-import { TEAM, clients, GOOGLE_REVIEW } from '../constants';
+import SEO     from '../seo/SEO';
+import { TEAM, clients, GOOGLE_REVIEW, SEO_DATA } from '../constants';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,7 +19,7 @@ const stats = [
 
 const reviews = [
   { name: 'Santosh Jadhav', role: 'Agricultural Products', initials: 'SJ', text: 'Working with Graphic Galaxy has been a great experience for our product packaging stickers. They deliver high-quality designs on time and help maintain strong branding for our products. Their pricing is affordable, the process is efficient, and the team is cooperative throughout. Highly recommended for reliable graphic design services in sangli.', rating: 5 },
-  { name: 'Everglow Creations', role: 'Jwellery Business', initials: 'EC', text: 'Absolutely loved the logo, bag design, and thank you card created by Graphic Galaxy for our jewellery brand at Jaysingpur. The designs were modern, classy, and gave our packaging a luxurious and emotional touch that customers genuinely appreciated. Their team perfectly understood our brand vision and created everything with great creativity and attention to detail. Professional service, unique concepts, timely delivery, and highly recommended for jewellery branding and packaging design. Great experience overall.', rating: 5 },
+  { name: 'Everglow Creations', role: 'Jewellery Business', initials: 'EC', text: 'Absolutely loved the logo, bag design, and thank you card created by Graphic Galaxy for our jewellery brand at Jaysingpur. The designs were modern, classy, and gave our packaging a luxurious and emotional touch that customers genuinely appreciated. Their team perfectly understood our brand vision and created everything with great creativity and attention to detail. Professional service, unique concepts, timely delivery, and highly recommended for jewellery branding and packaging design. Great experience overall.', rating: 5 },
   { name: 'Uma Datar', role: 'Radhey Dental Clinic', initials: 'UD', text: 'Had a great experience working with Graphic Galaxy for our clinic designs. They understood our vision perfectly and created clean, professional, and attractive creatives for us. The team was responsive, creative, and easy to work with throughout the process. Really happy with their work and would definitely recommend them.', rating: 5 },
 ];
 
@@ -52,6 +53,14 @@ const About = () => {
 
   return (
     <div className="bg-[#0B0F14]">
+      <SEO
+        title={SEO_DATA.about.title}
+        description={SEO_DATA.about.description}
+        canonical={SEO_DATA.about.url}
+        ogTitle={SEO_DATA.about.title}
+        ogDescription={SEO_DATA.about.description}
+        ogUrl={SEO_DATA.about.url}
+      />
       <Navbar />
 
       {/* Hero */}

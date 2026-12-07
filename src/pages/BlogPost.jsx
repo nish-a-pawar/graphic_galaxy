@@ -26,6 +26,11 @@ const BlogPost = () => {
   if (!post) {
     return (
       <div className="bg-[#0B0F14] min-h-screen text-white flex flex-col justify-between">
+        <SEO
+          title="Article Not Found | Graphic Galaxy"
+          description="The blog article you are looking for does not exist or has been moved."
+          robots="noindex, nofollow"
+        />
         <Navbar />
         <div className="max-w-4xl mx-auto px-6 py-36 text-center">
           <h1 className="text-4xl font-black mb-4">Article Not Found</h1>
@@ -81,6 +86,8 @@ const BlogPost = () => {
         title={metadata.title}
         description={metadata.description}
         canonical={`https://graphicgalaxystudio.netlify.app/blog/${slug}`}
+        ogTitle={metadata.title}
+        ogDescription={metadata.description}
         ogUrl={`https://graphicgalaxystudio.netlify.app/blog/${slug}`}
         ogImage={`https://graphicgalaxystudio.netlify.app${imageSrc}`}
         schema={articleSchema}

@@ -8,7 +8,7 @@ Services:
 - Banner Design
 - Social Media Design
 - Branding
-- Flayer Design
+- Flyer Design
 - Visiting Card Design
 - Poster Design
 - Instagram Post Design

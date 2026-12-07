@@ -299,10 +299,10 @@ export default function SignageBoardDesignInSangli() {
       <SEO
         title={SEO_DATA.signageDesign.title}
         description={SEO_DATA.signageDesign.description}
-        canonical="https://graphicgalaxystudio.netlify.app/signage-design-sangli"
+        canonical={SEO_DATA.signageDesign.url}
         ogTitle={SEO_DATA.signageDesign.title}
         ogDescription={SEO_DATA.signageDesign.description}
-        ogUrl="https://graphicgalaxystudio.netlify.app/signage-design-sangli"
+        ogUrl={SEO_DATA.signageDesign.url}
         schema={combinedSchema}
       />
 

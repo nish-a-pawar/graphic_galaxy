@@ -178,10 +178,10 @@ export default function LogoDesignInSangli() {
       <SEO
         title={SEO_DATA.logoDesign.title}
         description={SEO_DATA.logoDesign.description}
-        canonical="https://graphicgalaxystudio.netlify.app/logo-design-in-sangli"
+        canonical={SEO_DATA.logoDesign.url}
         ogTitle={SEO_DATA.logoDesign.title}
         ogDescription={SEO_DATA.logoDesign.description}
-        ogUrl="https://graphicgalaxystudio.netlify.app/logo-design-in-sangli"
+        ogUrl={SEO_DATA.logoDesign.url}
         schema={combinedSchema}
       />
 

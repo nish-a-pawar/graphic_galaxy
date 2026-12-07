@@ -64,7 +64,7 @@ const Footer = () => (
           <h4 className="text-xs font-black uppercase tracking-[0.2em] text-white/25 mb-6">Navigation</h4>
           <ul className="space-y-3">
             {[
-              { name: 'Services', path: '#services' },
+              { name: 'Services', path: '/#services' },
               { name: 'Portfolio', path: '/portfolio-graphic-designer-sangli' },
               { name: 'Blog', path: '/blog' },
               { name: 'About Us', path: '/about' },

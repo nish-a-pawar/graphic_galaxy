@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import Navbar  from '../components/Navbar';
 import Footer  from '../components/Footer';
+import SEO     from '../seo/SEO';
 import { Mail, Phone, MapPin, Share2 } from 'lucide-react';
-import { PHONE, EMAIL, ADDRESS, INSTAGRAM, GOOGLE_REVIEW, WHATSAPP_LINK } from '../constants';
+import { PHONE, EMAIL, ADDRESS, INSTAGRAM, GOOGLE_REVIEW, WHATSAPP_LINK, SEO_DATA } from '../constants';
 
 const Contact = () => {
   const [form, setForm] = useState({ name: '', message: '' });
@@ -15,6 +16,14 @@ const Contact = () => {
 
   return (
     <div className="bg-[#0B0F14]">
+      <SEO
+        title={SEO_DATA.contact.title}
+        description={SEO_DATA.contact.description}
+        canonical={SEO_DATA.contact.url}
+        ogTitle={SEO_DATA.contact.title}
+        ogDescription={SEO_DATA.contact.description}
+        ogUrl={SEO_DATA.contact.url}
+      />
       <Navbar />
 
       {/* Hero */}

@@ -57,7 +57,7 @@ const eventDesignSchema = [
         streetAddress: ADDRESS,
         addressLocality: "Sangli",
         addressRegion: "Maharashtra",
-        postalCode: "416416",
+        postalCode: "416415",
         addressCountry: "IN",
       },
       telephone: PHONE,
@@ -428,12 +428,12 @@ const EventGraphicDesignInSangli = () => {
   return (
     <div className="bg-[#0B0F14] text-[#F9FAFB] min-h-screen font-inter selection:bg-amber-400/30 selection:text-amber-200 overflow-x-hidden">
       <SEO
-        title="Event Graphic Design in Sangli | Event Creatives & Branding"
-        description="Event graphic design in Sangli for corporate events, exhibitions and sports events. Graphic Galaxy creates event creatives, banners, backdrops, standees and promotional designs."
-        canonical="https://graphicgalaxystudio.netlify.app/event-graphic-design-in-sangli"
-        ogTitle="Event Graphic Design in Sangli | Event Creatives & Branding"
-        ogDescription="Event graphic design in Sangli for corporate events, exhibitions and sports events. Graphic Galaxy creates event creatives, banners, backdrops, standees and promotional designs."
-        ogUrl="https://graphicgalaxystudio.netlify.app/event-graphic-design-in-sangli"
+        title={SEO_DATA.eventGraphicDesign.title}
+        description={SEO_DATA.eventGraphicDesign.description}
+        canonical={SEO_DATA.eventGraphicDesign.url}
+        ogTitle={SEO_DATA.eventGraphicDesign.title}
+        ogDescription={SEO_DATA.eventGraphicDesign.description}
+        ogUrl={SEO_DATA.eventGraphicDesign.url}
         ogImage="https://res.cloudinary.com/daxfbjcpc/image/upload/v1787564375/WhatsApp_Image_2026-08-24_at_3.07.05_PM_dwcoll.jpg"
         robots="index, follow"
         schema={eventDesignSchema}

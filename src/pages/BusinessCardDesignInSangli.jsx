@@ -1,6 +1,4 @@
 import React from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
 import { Zap, ArrowRight } from "lucide-react";
 import Navbar from "../components/Navbar";
@@ -60,10 +58,10 @@ const BusinessCardDesignInSangli = () => {
       <SEO
         title={seo.title}
         description={seo.description}
-        canonical={`https://graphicgalaxystudio.netlify.app${seo.url}`}
+        canonical={seo.url}
         ogTitle={seo.title}
         ogDescription={seo.description}
-        ogUrl={`https://graphicgalaxystudio.netlify.app${seo.url}`}
+        ogUrl={seo.url}
         schema={combinedSchema}
       />
 
@@ -127,13 +125,15 @@ const BusinessCardDesignInSangli = () => {
           <p className="text-lg text-gray-400 mb-8 max-w-2xl mx-auto">
             Contact us today for a free consultation and get a custom quote for your business card project.
           </p>
-          <Link
-            to={WHATSAPP_LINK}
+          <a
+            href={WHATSAPP_LINK}
+            target="_blank"
+            rel="noreferrer"
             className="btn-amber px-10 py-5 inline-flex items-center gap-2 text-xl group"
           >
             <Zap className="fill-current" />
             Get Started <ArrowRight className="group-hover:translate-x-1 transition-transform" />
-          </Link>
+          </a>
         </section>
       </main>
 

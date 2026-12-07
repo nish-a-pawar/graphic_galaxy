@@ -71,7 +71,7 @@ const designStoriesSchema = [
         "@type": "PostalAddress",
         streetAddress: "Near Pramod Dairy, Vishrambag",
         addressLocality: "Sangli",
-        postalCode: "416416",
+        postalCode: "416415",
         addressRegion: "Maharashtra",
         addressCountry: "IN",
       },

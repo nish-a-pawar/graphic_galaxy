@@ -1,5 +1,4 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { 
   Zap, 
@@ -17,6 +16,7 @@ import {
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import SEO from '../seo/SEO';
 import { SEO_DATA, WHATSAPP_LINK, SOCIAL_MEDIA_TYPES, SOCIALMEDIA_PROJECTS } from '../constants';
 
 const SocialMediaDesignInSangli = () => {
@@ -45,11 +45,14 @@ const SocialMediaDesignInSangli = () => {
 
   return (
     <div className="bg-[#0B0F14] text-[#F9FAFB] min-h-screen font-inter selection:bg-amber-500/30 overflow-x-hidden">
-      <Helmet>
-        <title>{seo.title}</title>
-        <meta name="description" content={seo.description} />
-        <link rel="canonical" href={seo.url} />
-      </Helmet>
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        canonical={seo.url}
+        ogTitle={seo.title}
+        ogDescription={seo.description}
+        ogUrl={seo.url}
+      />
 
       <Navbar />
 

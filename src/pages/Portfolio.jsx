@@ -6,6 +6,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import CTA from "../components/CTA";
 import PortfolioCard from "../components/PortfolioCard";
+import SEO from "../seo/SEO";
 
 import {
   RECENT_PROJECTS,
@@ -18,8 +19,8 @@ import {
   SOCIALMEDIA_PROJECTS,
   BUSINESSCARD_PROJECTS,
   BANNER_PROJECTS,
-  ARCH_PROJECTS
-  
+  ARCH_PROJECTS,
+  SEO_DATA
 } from "../constants";
 
 const categories = [
@@ -127,6 +128,14 @@ const Portfolio = () => {
 
   return (
     <div className="bg-[#0B0F14]">
+      <SEO
+        title={SEO_DATA.portfolio.title}
+        description={SEO_DATA.portfolio.description}
+        canonical={SEO_DATA.portfolio.url}
+        ogTitle={SEO_DATA.portfolio.title}
+        ogDescription={SEO_DATA.portfolio.description}
+        ogUrl={SEO_DATA.portfolio.url}
+      />
       <Navbar />
 
       {/* HERO */}

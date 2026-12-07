@@ -99,7 +99,7 @@ const PackagingDesignInSangli = () => {
         "streetAddress": "Near Pramod Dairy, Vishrambag",
         "addressLocality": "Sangli",
         "addressRegion": "Maharashtra",
-        "postalCode": "416416",
+        "postalCode": "416415",
         "addressCountry": "IN"
       },
       "url": "https://graphicgalaxystudio.netlify.app"
@@ -280,7 +280,7 @@ const PackagingDesignInSangli = () => {
             />
             <ShowcaseCard
               image={anuj}
-              title="Anuj Jwellers"
+              title="Anuj Jewellers"
               type="Premium Bag Design"
               alt="Luxury shopping bag packaging design for jewellery store in Sangli"
               colSpan="lg:col-span-2"

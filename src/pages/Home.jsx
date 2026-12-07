@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Palette, Box, FileText, Heart, Zap, Layout, Image, ShoppingBag, Trophy, Shirt, Camera, Calendar } from 'lucide-react';
-import { SERVICES } from '../constants';
+import { Palette, Box, FileText, Heart, Zap, Layout, Image, ShoppingBag, Trophy, Shirt, Camera, Calendar, CreditCard } from 'lucide-react';
+import { SERVICES, SEO_DATA } from '../constants';
+import SEO from '../seo/SEO';
 
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
@@ -22,6 +23,7 @@ const activeRoutes = [
   "/packaging-design-in-sangli",
   "/social-media-design-sangli",
   "/event-graphic-design-in-sangli",
+  "/business-card-design-sangli",
   "/invitation-design-sangli",
   "/signage-design-sangli",
   "/brochure-design-sangli",
@@ -34,6 +36,7 @@ const iconMap = {
   "Packaging Design": Box,
   "Social Media Design": Camera,
   "Event Graphic Design": Calendar,
+  "Business Card Design": CreditCard,
   "Brochure Design": FileText,
   "Flyer Design": Zap,
   "Invitation Design": Heart,
@@ -75,6 +78,14 @@ const Home = () => {
 
   return (
     <div className="bg-[#0B0F14]">
+      <SEO
+        title={SEO_DATA.home.title}
+        description={SEO_DATA.home.description}
+        canonical={SEO_DATA.home.url}
+        ogTitle={SEO_DATA.home.title}
+        ogDescription={SEO_DATA.home.description}
+        ogUrl={SEO_DATA.home.url}
+      />
       <Navbar />
       <Hero />
       <RecentWork />

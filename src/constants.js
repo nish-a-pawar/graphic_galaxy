@@ -6,7 +6,7 @@ export const EMAIL = "graphicgalaxy2022@gmail.com";
 export const INSTAGRAM = "https://instagram.com/galaxy_graphics_ind";
 export const GOOGLE_REVIEW = "https://g.page/r/CZASs3F2JEScEBM/review";
 export const ADDRESS =
-  "Near Pramod Dairy, Vishrambag, Sangli – 416416, Maharashtra";
+  "Near Pramod Dairy, Vishrambag, Sangli – 416415, Maharashtra";
 export const SITE_URL = "https://graphicgalaxystudio.netlify.app";
 export const LOGO =
   "https://res.cloudinary.com/daxfbjcpc/image/upload/v1788078157/white_logo_quteom.png";
@@ -200,7 +200,7 @@ export const PACKAGING_PROJECTS = [
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1776439606/premium_bag_sf4lke.webp",
     title: "Luxury Shopping Bag Design",
     category: "Bag Design",
-    alt: "Luxury shopping bag packaging design for jwellery shop in Sangli",
+    alt: "Luxury shopping bag packaging design for jewellery shop in Sangli",
   },
   {
     id: "b3",
@@ -255,7 +255,7 @@ export const PACKAGING_PROJECTS = [
     id: "b9",
     image:
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1792045751/Teal_Marathi_Collection_Shopping_Bag_a18qgg.png",
-    title: "Shoping Bag Design",
+    title: "Shopping Bag Design",
     category: "Bag Design",
     alt: "Shopping carry bag design for retail branding of a clothing store in sangli ",
   },
@@ -357,9 +357,9 @@ export const PACKAGING_PROJECTS = [
     id: "s7",
     image:
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790938602/ChatGPT_Image_Oct_2_2026_04_24_46_PM_ywikqn.webp",
-    title: " Jaggary Sticker ",
+    title: " Jaggery Sticker ",
     category: "Sticker Design",
-    alt: " Sanjyot Jaggary packaging sticker design for food product labeling in Sangli",
+    alt: " Sanjyot Jaggery packaging sticker design for food product labeling in Sangli",
   },
    
 
@@ -390,7 +390,7 @@ export const PACKAGING_PROJECTS = [
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790938602/ChatGPT_Image_Oct_2_2026_04_24_53_PM_pvi5bz.webp",
     title: "Jaggery Pouch Packaging",
     category: "Pouch Design",
-    alt: "Jaggry pouch packaging design for product branding .Minimalistic Pouch design for organic food brand in sangli",
+    alt: "Jaggery pouch packaging design for product branding. Minimalistic pouch design for organic food brand in Sangli",
   },
 
    {
@@ -399,7 +399,7 @@ export const PACKAGING_PROJECTS = [
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790938602/Premium_Jaggery_Powder_Packaging_Display_lnehxz.webp",
     title: "Jaggery Pouch Packaging",
     category: "Pouch Design",
-    alt: "Jaggry Pouch packaging design for product branding .Process oriented pouch design for organic food brand in sangli",
+    alt: "Jaggery Pouch packaging design for product branding. Process-oriented pouch design for organic food brand in Sangli",
   },
 ];
 
@@ -500,23 +500,23 @@ export const BANNER_PROJECTS =
     image :"https://res.cloudinary.com/daxfbjcpc/image/upload/v1787994074/WhatsApp_Image_2026-08-27_at_12.19.24_PM_2_lavkq9.jpg" ,
     title :"Banner Design",
     category:"Banner Design",
-    alt:"Banner ,flex , hording Design in Sangli"
+    alt:"Banner, flex, hoarding design in Sangli"
   } ,
 
   {
     id : "ban02",
     image :"https://res.cloudinary.com/daxfbjcpc/image/upload/v1792052153/RV_Jewellers_Festive_Banner_Display_mzmtsk.png" ,
-    title : "Jwellery Shop Banner",
+    title : "Jewellery Shop Banner",
     category:"Banner Design",
-    alt:"offer Banner ,flex , hording Design in Sangli"
+    alt:"Offer banner, flex, hoarding design in Sangli"
   } ,
 
     {
     id : "ban03",
     image :"https://res.cloudinary.com/daxfbjcpc/image/upload/v1792051341/jwellery-shop-banner-design-in-sangli_fg9uo5.png" ,
-    title : "Jwellery Shop Banner",
+    title : "Jewellery Shop Banner",
     category:"Banner Design",
-    alt:"offer Banner ,flex , hording Design in Sangli"
+    alt:"Offer banner, flex, hoarding design in Sangli"
   } ,
 
   
@@ -747,7 +747,7 @@ export const LOGO_PROJECTS = [
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790852592/Raabta_Sunrise_Logo_g6zhys.png",
     mockupImage:
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790852592/Raabta_Sunrise_Logo_g6zhys.png",
-    title: "Lucky Eggs  - Sangli's Icecream Brand ",
+    title: "Raabta - Sangli's Icecream Brand",
     category: "Logo Design",
     alt: "Raabta is newly launched icecream brand in sangli  got logo design in Sangli ",
   },
@@ -817,7 +817,7 @@ export const SIGNAGE_PROJECTS = [
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1780986611/backlit_board_for_salon_shop_hospitals_in_sangli_miraj_kupwad_dt9hnw.png",
     title: "Backlit Board",
     category: "Signage Design",
-    alt: "Custom bakclit board design in Sangli",
+    alt: "Custom backlit board design in Sangli",
   },
   {
     id: "sg5",
@@ -1022,7 +1022,7 @@ export const RECENT_PROJECTS = [
     accent: "#10b981",
     image:
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787564375/WhatsApp_Image_2026-08-24_at_3.07.05_PM_dwcoll.jpg",
-    alt: "Cylothon 2026 branding design by Graphic Galaxy at sangli ",
+    alt: "Cyclothon 2026 branding design by Graphic Galaxy at Sangli",
    
   }
 ];
@@ -1106,103 +1106,101 @@ export const BLOG_POSTS = [
 
 export const SEO_DATA = {
   home: {
-    title: "Graphic Designer in Sangli | Graphic Galaxy", // 47 chars
+    title: "Graphic Designer in Sangli | Logo & Packaging | Graphic Galaxy",
     description:
-      "Graphic Galaxy – Professional logo design, packaging, and social media design services in Sangli, Maharashtra. Get a free quote today.",
-    url: "/",
+      "5.0 rated graphic design studio in Vishrambag, Sangli. Logo, packaging, visiting card, sticker and event design. WhatsApp 84597 63568.",
+    url: "https://graphicgalaxystudio.netlify.app/",
   },
   about: {
-    title: "About Us | Design Studio in Sangli – Graphic Galaxy", // 55 chars
+    title: "About Graphic Galaxy | Design Studio in Vishrambag, Sangli",
     description:
-      "Graphic Galaxy is a creative design studio founded in 2022 in Sangli, Maharashtra. Meet our team of professional graphic designers.",
-    url: "/about",
+      "Meet the Graphic Galaxy team, a design studio in Sangli started in 2022 by Vaibhav Biradar.",
+    url: "https://graphicgalaxystudio.netlify.app/about",
   },
   contact: {
-    title: "Contact Graphic Galaxy | Graphic Designer Sangli", // 53 chars
+    title: "Contact Graphic Galaxy | Vishrambag, Sangli | 84597 63568",
     description:
-      "Contact Graphic Galaxy for logo, packaging and social media design in Sangli. WhatsApp us for a free quote.",
-    url: "/contact",
+      "Visit us near Pramod Dairy, Vishrambag, Sangli, or WhatsApp 84597 63568 for a design quote.",
+    url: "https://graphicgalaxystudio.netlify.app/contact",
   },
   portfolio: {
-    title: "Design Portfolio & Projects | Graphic Galaxy", // 49 chars
+    title: "Graphic Design Portfolio in Sangli | Event & Packaging Work",
     description:
       "View our graphic design portfolio – logos, packaging, social media designs for businesses in Sangli and Maharashtra.",
-    url: "/portfolio-graphic-designer-sangli",
+    url: "https://graphicgalaxystudio.netlify.app/portfolio-graphic-designer-sangli",
   },
   blog: {
-    title: "Graphic Design Blog & Branding Tips | Graphic Galaxy", // 56 chars
+    title: "Graphic Design Blog & Branding Tips | Graphic Galaxy",
     description:
       "Read the latest insights on graphic design, logo branding, and packaging trends from our experts in Sangli, Maharashtra.",
-    url: "/blog",
+    url: "https://graphicgalaxystudio.netlify.app/blog",
   },
   services: {
-    title: "Graphic Design Services in Sangli | Graphic Galaxy", // 54 chars
+    title: "Graphic Design Services in Sangli | Graphic Galaxy",
     description:
       "Logo, packaging, social media, brochure and more — professional graphic design services for businesses in Sangli, Maharashtra.",
-    url: "/services",
+    url: "https://graphicgalaxystudio.netlify.app/#services",
   },
   logoDesign: {
-    title: "Logo Design Services in Sangli | Graphic Galaxy", // 51 chars
+    title: "Logo Design in Sangli from ₹1,500 | Graphic Galaxy",
     description:
-      "Looking for a logo designer in Sangli? Graphic Galaxy creates professional logos for businesses in Sangli, Miraj and Maharashtra.",
-    url: "/logo-design-in-sangli",
+      "Custom logo design for shops, brands and startups in Sangli and Miraj. Delivery in 2–7 days. Get a free quote on WhatsApp.",
+    url: "https://graphicgalaxystudio.netlify.app/logo-design-in-sangli",
   },
   packagingDesign: {
-    title: "Packaging Design Services in Sangli | Graphic Galaxy",
+    title: "Packaging Design in Sangli | Pouch, Box & Label Design",
     description:
-      "Custom product, food packaging, box and label design services in Sangli, Vishrambag, Miraj and Kupwad. Create professional packaging that makes your brand stand out.",
+      "Pouch, box, label and paper bag design for food, cosmetic and retail brands in Sangli. Print-ready files. Free quote on WhatsApp.",
     url: "https://graphicgalaxystudio.netlify.app/packaging-design-in-sangli",
   },
   socialMediaDesign: {
-    title: "Social Media Design & Content Kits | Graphic Galaxy", // 55 chars
+    title: "Social Media Post Design in Sangli | Graphic Galaxy",
     description:
-      "Boost your online presence with professional social media design in Sangli. Creative posts, stories, and content kits for businesses.",
-    url: "/social-media-design-sangli",
+      "Instagram and Facebook post, story and reel cover design for clinics, shops and brands in Sangli.",
+    url: "https://graphicgalaxystudio.netlify.app/social-media-design-sangli",
   },
   brochureDesign: {
-    title: "Business Brochure Design in Sangli | Graphic Galaxy", // 55 chars
+    title: "Brochure Design in Sangli | Bi-fold, Tri-fold & Catalogue",
     description:
-      "Professional brochure design services in Sangli. Bi-fold, tri-fold, and multi-page brochures that effectively communicate your brand story.",
-    url: "/brochure-design-sangli",
+      "Brochure and product catalogue design for businesses in Sangli. Print-ready and digital PDF. Free quote on WhatsApp.",
+    url: "https://graphicgalaxystudio.netlify.app/brochure-design-sangli",
   },
   flyerDesign: {
-    title: "Creative Flyer Design in Sangli | Graphic Galaxy", // 53 chars
+    title: "Flyer & Pamphlet Design in Sangli | Graphic Galaxy",
     description:
-      "Eye-catching flyer design in Sangli. Perfect for events, promotions, and local marketing. Get high-quality, print-ready designs today.",
-    url: "/flyer-design-sangli",
+      "Flyer and pamphlet design in Marathi and English for offers, openings and events in Sangli. Quick delivery.",
+    url: "https://graphicgalaxystudio.netlify.app/flyer-design-sangli",
   },
 
   invitationDesign: {
-    title: "Premium Invitation & Card Design | Graphic Galaxy", // 53 chars
+    title: "Wedding Invitation Card Design in Sangli | Graphic Galaxy",
     description:
-      "Premium invitation design in Sangli. Custom wedding cards, corporate event invites, and birthday invitations with a premium touch.",
-    url: "/invitation-design-sangli",
+      "Wedding, reception, griha pravesh and video invitations designed in Sangli. Order on WhatsApp.",
+    url: "https://graphicgalaxystudio.netlify.app/invitation-design-sangli",
   },
   bookletMagazine: {
-    title: "Booklet & Magazine Design Sangli | Graphic Galaxy", // 54 chars
+    title: "Booklet & Magazine Design in Sangli | Graphic Galaxy",
     description:
-      "Professional booklet and magazine design in Sangli. High-end editorial layouts for annual reports, catalogs, and lifestyle magazines.",
-    url: "/booklet-magazine-design-sangli",
+      "Booklet, magazine, annual report and catalogue layout design in Sangli. Print-ready files.",
+    url: "https://graphicgalaxystudio.netlify.app/booklet-magazine-design-sangli",
   },
   businessCardDesign: {
-    title: "Business Card Design",
-    desc: "Professional business card design and printing services in Sangli, Miraj, Vishrambag, Kupwad.",
-    path: "/business-card-design-sangli",
-    icon: "▣",
-    tag: "Expertise",
-    footerLabel: "Business Card Design",
+    title: "Visiting Card Design & Printing in Sangli | Graphic Galaxy",
+    description:
+      "Premium visiting card design and printing in Sangli, Vishrambag and Miraj. QR, foil and custom shape cards. WhatsApp for a quote.",
+    url: "https://graphicgalaxystudio.netlify.app/business-card-design-sangli",
   },
   signageDesign: {
-    title: "Shop Signage & Glow Board Design | Graphic Galaxy", // 53 chars
+    title: "Signage, Glow Board & Name Plate Design in Sangli",
     description:
-      "Professional signage board design in Sangli. Shop boards, glow signs, ACP boards, 3D letter signs for businesses in Sangli, Miraj & Kolhapur.",
-    url: "/signage-design-sangli",
+      "Shop board, LED, ACP, acrylic and name plate design in Sangli and Miraj. Design from ₹1,500.",
+    url: "https://graphicgalaxystudio.netlify.app/signage-design-sangli",
   },
   eventGraphicDesign: {
-    title: "Event Graphic Design in Sangli | Event Creatives & Branding",
+    title: "Event & Marathon Branding in Sangli | Graphic Galaxy",
     description:
-      "Event graphic design in Sangli for corporate events, exhibitions and sports events. Graphic Galaxy creates event creatives, banners, backdrops, standees and promotional designs.",
-    url: "/event-graphic-design-in-sangli",
+      "Marathon, sports and corporate event branding in Sangli: posters, T-shirts, trophies, arches and backdrops.",
+    url: "https://graphicgalaxystudio.netlify.app/event-graphic-design-in-sangli",
   },
   khakhraCaseStudy: {
     title:

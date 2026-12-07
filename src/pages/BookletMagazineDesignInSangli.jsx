@@ -1,7 +1,6 @@
 /* eslint-disable react/prop-types */
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { 
   BookOpen, 
@@ -18,6 +17,7 @@ import {
 } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import SEO from '../seo/SEO';
 import { SEO_DATA, WHATSAPP_LINK } from '../constants';
 
 // Assets
@@ -50,11 +50,14 @@ const BookletMagazineDesignInSangli = () => {
 
   return (
     <div className="bg-[#0B0F14] text-[#F9FAFB] min-h-screen font-inter selection:bg-amber-500/30 overflow-x-hidden">
-      <Helmet>
-        <title>{seo.title}</title>
-        <meta name="description" content={seo.description} />
-        <link rel="canonical" href={seo.url} />
-      </Helmet>
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        canonical={seo.url}
+        ogTitle={seo.title}
+        ogDescription={seo.description}
+        ogUrl={seo.url}
+      />
 
       <Navbar />
 
@@ -224,8 +227,8 @@ const BookletMagazineDesignInSangli = () => {
       {/* --- WHY CHOOSE US --- */}
       <section className="py-24 lg:py-40">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20 items-center">
-            <div className="lg:w-1/2">
+          <div className="max-w-5xl mx-auto">
+            <div>
               <h2 className="text-4xl lg:text-6xl font-black mb-8 leading-tight">Mastery in <br /> Every <span className="text-amber-500 underline decoration-2 underline-offset-8">Single</span> Detail</h2>
               <p className="text-gray-400 text-lg mb-12">
                 Booklets and magazines are tangible assets. We ensure they feel premium in the hands and look stunning on the screen.
@@ -252,21 +255,6 @@ const BookletMagazineDesignInSangli = () => {
                   title="Quick Iteration"
                   desc="Rapid prototyping of layouts for your fast approvals."
                 />
-              </div>
-            </div>
-
-            <div className="relative lg:w-1/2">
-              <div className="relative z-10 glass-dark rounded-[2.5rem] p-8 lg:p-12 border border-white/10 glow-amber/5">
-                <blockquote className="text-2xl font-medium italic text-gray-200 mb-8 leading-relaxed">
-                  {"\""}Their magazine layout changed how our stakeholders viewed our company. It was clean, bold, and extremely professional.{"\""}
-                </blockquote>
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center font-bold text-gray-900">TP</div>
-                  <div>
-                    <div className="font-bold text-white">Tanmay Patil</div>
-                    <div className="text-gray-500 text-sm italic">Lead Editor, Sangli</div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

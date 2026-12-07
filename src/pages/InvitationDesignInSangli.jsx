@@ -1,11 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
 import { Heart, Zap, ArrowRight } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import InvitationSection from "../components/InvitationSection";
+import SEO from "../seo/SEO";
 import { SEO_DATA, WHATSAPP_LINK, INVITATION_PROJECTS } from "../constants";
 
 const InvitationDesignInSangli = () => {
@@ -13,11 +13,14 @@ const InvitationDesignInSangli = () => {
 
   return (
     <div className="bg-[#0B0F14] text-[#F9FAFB] min-h-screen font-inter selection:bg-amber-500/30 overflow-x-hidden">
-      <Helmet>
-        <title>{seo.title}</title>
-        <meta name="description" content={seo.description} />
-        <link rel="canonical" href={`${seo.url}`} />
-      </Helmet>
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        canonical={seo.url}
+        ogTitle={seo.title}
+        ogDescription={seo.description}
+        ogUrl={seo.url}
+      />
 
       <Navbar />
 

@@ -5,7 +5,13 @@ import Navbar  from '../components/Navbar';
 import Footer  from '../components/Footer';
 import CTA     from '../components/CTA';
 import SEO     from '../seo/SEO';
-import { TEAM, clients, GOOGLE_REVIEW, SEO_DATA } from '../constants';
+import {
+  TEAM,
+  clients,
+  GOOGLE_REVIEW,
+  GOOGLE_REVIEWS,
+  SEO_DATA,
+} from '../constants';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -16,13 +22,6 @@ const stats = [
   { value: '50+',  label: 'Projects Done'},
   { value: '5.0★', label: 'Google Rating'},
 ];
-
-const reviews = [
-  { name: 'Santosh Jadhav', role: 'Agricultural Products', initials: 'SJ', text: 'Working with Graphic Galaxy has been a great experience for our product packaging stickers. They deliver high-quality designs on time and help maintain strong branding for our products. Their pricing is affordable, the process is efficient, and the team is cooperative throughout. Highly recommended for reliable graphic design services in sangli.', rating: 5 },
-  { name: 'Everglow Creations', role: 'Jewellery Business', initials: 'EC', text: 'Absolutely loved the logo, bag design, and thank you card created by Graphic Galaxy for our jewellery brand at Jaysingpur. The designs were modern, classy, and gave our packaging a luxurious and emotional touch that customers genuinely appreciated. Their team perfectly understood our brand vision and created everything with great creativity and attention to detail. Professional service, unique concepts, timely delivery, and highly recommended for jewellery branding and packaging design. Great experience overall.', rating: 5 },
-  { name: 'Uma Datar', role: 'Radhey Dental Clinic', initials: 'UD', text: 'Had a great experience working with Graphic Galaxy for our clinic designs. They understood our vision perfectly and created clean, professional, and attractive creatives for us. The team was responsive, creative, and easy to work with throughout the process. Really happy with their work and would definitely recommend them.', rating: 5 },
-];
-
 
 const About = () => {
   const teamRef    = useRef(null);
@@ -135,7 +134,7 @@ const About = () => {
             <h2 className="text-4xl md:text-5xl font-black text-white">What Clients Say</h2>
           </div>
           <div ref={reviewsRef} className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {reviews.map((r, i) => (
+            {GOOGLE_REVIEWS.map((r, i) => (
               <div key={i} className="review-card bg-[#111827] border border-[#2D3748] rounded-3xl p-7 hover:border-amber-400/40 hover:shadow-[0_0_20px_rgba(245,158,11,0.08)] transition-all duration-300" style={{ opacity: 0 }}>
                 <div className="flex gap-0.5 mb-4">
                   {[...Array(r.rating)].map((_, j) => <span key={j} className="text-amber-400">★</span>)}

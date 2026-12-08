@@ -13,6 +13,7 @@ const PortfolioCard = ({
   total,
   projects,
   caseStudyUrl,
+  caseStudyLinkText,
 }) => {
   const [open, setOpen] = useState(false);
   const [modalIdx, setModalIdx] = useState(index);
@@ -139,6 +140,9 @@ const PortfolioCard = ({
 
   const currentVideoUrl = current.url;
   const currentCaseStudyUrl = current.caseStudyUrl || (modalIdx === index ? caseStudyUrl : null);
+  const currentCaseStudyLinkText =
+    current.caseStudyLinkText || (modalIdx === index ? caseStudyLinkText : null);
+  const storyLinkText = currentCaseStudyLinkText || "See Story →";
 
   // ENQUIRY LINK
   const enquiryLink = `${WHATSAPP_LINK}&text=${encodeURIComponent(
@@ -226,7 +230,7 @@ const PortfolioCard = ({
                 onClick={(e) => e.stopPropagation()}
                 className="text-xs font-bold text-amber-400 hover:text-amber-300 transition-colors inline-flex items-center gap-1 hover:underline md:hidden"
               >
-                See Story →
+                {storyLinkText}
               </Link>
             )}
           </div>
@@ -240,7 +244,7 @@ const PortfolioCard = ({
               onClick={(e) => e.stopPropagation()}
               className="inline-flex items-center gap-1 rounded-full border border-amber-400 bg-[#0B0F14]/90 backdrop-blur-md px-3.5 py-1.5 text-xs font-bold text-amber-400 transition-all duration-300 hover:scale-105 hover:bg-amber-400 hover:text-[#0B0F14] shadow-lg"
             >
-              See Story →
+              {storyLinkText}
             </Link>
           )}
           <a
@@ -315,7 +319,7 @@ const PortfolioCard = ({
                   }}
                   className="inline-flex items-center gap-1 rounded-full border border-amber-400 bg-amber-400/10 px-3 py-1.5 md:px-4 md:py-1.5 text-xs md:text-sm font-bold text-amber-400 transition-all duration-300 hover:scale-[1.05] hover:bg-amber-400 hover:text-[#0B0F14]"
                 >
-                  See Story →
+                  {storyLinkText}
                 </Link>
               </>
             )}

@@ -5,6 +5,31 @@ export const PHONE = "+91 84597 63568";
 export const EMAIL = "graphicgalaxy2022@gmail.com";
 export const INSTAGRAM = "https://instagram.com/galaxy_graphics_ind";
 export const GOOGLE_REVIEW = "https://g.page/r/CZASs3F2JEScEBM/review";
+export const GOOGLE_RATING = "5.0";
+export const GOOGLE_REVIEW_COUNT = "42+";
+export const GOOGLE_REVIEWS = [
+  {
+    name: "Santosh Jadhav",
+    role: "Agricultural Products",
+    initials: "SJ",
+    text: "Working with Graphic Galaxy has been a great experience for our product packaging stickers. They deliver high-quality designs on time and help maintain strong branding for our products. Their pricing is affordable, the process is efficient, and the team is cooperative throughout. Highly recommended for reliable graphic design services in sangli.",
+    rating: 5,
+  },
+  {
+    name: "Everglow Creations",
+    role: "Jewellery Business",
+    initials: "EC",
+    text: "Absolutely loved the logo, bag design, and thank you card created by Graphic Galaxy for our jewellery brand at Jaysingpur. The designs were modern, classy, and gave our packaging a luxurious and emotional touch that customers genuinely appreciated. Their team perfectly understood our brand vision and created everything with great creativity and attention to detail. Professional service, unique concepts, timely delivery, and highly recommended for jewellery branding and packaging design. Great experience overall.",
+    rating: 5,
+  },
+  {
+    name: "Uma Datar",
+    role: "Radhey Dental Clinic",
+    initials: "UD",
+    text: "Had a great experience working with Graphic Galaxy for our clinic designs. They understood our vision perfectly and created clean, professional, and attractive creatives for us. The team was responsive, creative, and easy to work with throughout the process. Really happy with their work and would definitely recommend them.",
+    rating: 5,
+  },
+];
 export const ADDRESS =
   "Near Pramod Dairy, Vishrambag, Sangli – 416415, Maharashtra";
 export const SITE_URL = "https://graphicgalaxystudio.netlify.app";
@@ -351,6 +376,8 @@ export const PACKAGING_PROJECTS = [
     title: "Krisha Khakhra Packaging",
     category: "Sticker Design",
     alt: "Krisha Khakhra packaging sticker design for food product labeling in Sangli",
+    caseStudyUrl: "/portfolio/khakhra-sticker-design",
+    caseStudyLinkText: "Krisha Khakhra packaging case study",
   },
 
   {
@@ -1009,7 +1036,7 @@ export const RECENT_PROJECTS = [
     image:
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787564375/WhatsApp_Image_2026-08-24_at_3.07.05_PM_dwcoll.jpg",
     alt: "Dandoba Hill Run Walk 2026 branding design by Graphic Galaxy",
-    caseStudyUrl: "/case-study/dandoba-hill-run-2026",
+    caseStudyUrl: "/portfolio/dandoba-hill-run-2026-branding",
   },
 
     {
@@ -1206,7 +1233,7 @@ export const SEO_DATA = {
     title:
       "Krisha Khakhra Packaging Design | Food Packaging Case Study | Graphic Galaxy",
     description:
-      "Krisha Khakhra packaging design case study by Graphic Galaxy, featuring custom food packaging, khakhra label design and food branding in Sangli.",
+      "How Graphic Galaxy created one master packaging sticker design for Krisha Khakhra, with a small flavour-name sticker for each flavour. Food packaging design in Sangli.",
     url: "https://graphicgalaxystudio.netlify.app/portfolio/khakhra-sticker-design",
   },
 };
@@ -1221,7 +1248,7 @@ export const KRISHA_KHAKHRA_CASE_STUDY = {
   // Images & ALTs
   heroImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
-  heroImageAlt: "Krisha Khakhra packaging design",
+  heroImageAlt: "Krisha Khakhra packaging design by Graphic Galaxy in Sangli",
   thumbnailImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
   thumbnailAlt: "Krisha Khakhra food packaging design in Sangli",
@@ -1230,20 +1257,20 @@ export const KRISHA_KHAKHRA_CASE_STUDY = {
 
   beforeImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787209249/food-packaging-sticker-design-near-me_yvvk6t.webp",
-  beforeImageAlt: "Krisha Khakhra plain packaging before design",
+  beforeImageAlt: "Krisha Khakhra packaging before the flavour-name sticker design in Sangli",
 
   afterImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
-  afterImageAlt: "Krisha Khakhra food packaging design in Sangli",
+  afterImageAlt: "Krisha Khakhra food packaging with a flavour-name sticker in Sangli",
 
   flatLabelImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-sticker-design-in-sangli_gbhjle.webp",
-  flatLabelImageAlt: "Custom khakhra label design",
+  flatLabelImageAlt: "Krisha Khakhra flavour-name sticker label design in Sangli",
 
   finalMockupImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
-  finalMockupAlt: "Krisha Khakhra packaging mockup",
-  finalMockupRevealAlt: "Food packaging label design by Graphic Galaxy",
+  finalMockupAlt: "Krisha Khakhra package with flavour-name sticker in Sangli",
+  finalMockupRevealAlt: "Food packaging label design by Graphic Galaxy in Sangli",
 
   // Audio Narration Chapters
   audioChapters: [
@@ -1491,7 +1518,7 @@ export const KRISHA_KHAKHRA_CASE_STUDY = {
     title:
       "Krisha Khakhra Packaging Design | Food Packaging Case Study | Graphic Galaxy",
     description:
-      "Krisha Khakhra packaging design case study by Graphic Galaxy, featuring custom food packaging, khakhra label design and food branding in Sangli.",
+      "How Graphic Galaxy created one master packaging sticker design for Krisha Khakhra, with a small flavour-name sticker for each flavour. Food packaging design in Sangli.",
     canonical:
       "https://graphicgalaxystudio.netlify.app/portfolio/khakhra-sticker-design",
     h1: "Krisha Khakhra Packaging Design",

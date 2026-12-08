@@ -20,6 +20,7 @@ import {
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FAQ from '../components/FAQ';
+import ReviewsSection from '../components/ReviewsSection';
 import SEO from '../seo/SEO';
 import { SEO_DATA, WHATSAPP_LINK } from '../constants';
 
@@ -304,6 +305,15 @@ const PackagingDesignInSangli = () => {
         </div>
       </section>
 
+      <p className="container mx-auto px-6 pb-12 text-center text-sm text-gray-400">
+        <Link
+          to="/portfolio/khakhra-sticker-design"
+          className="font-bold text-amber-400 transition-colors hover:text-amber-300 hover:underline"
+        >
+          Krisha Khakhra packaging case study
+        </Link>
+      </p>
+
       <section className="py-8 sm:py-10">
         <div className="container mx-auto px-4 sm:px-6">
 
@@ -566,6 +576,8 @@ const PackagingDesignInSangli = () => {
           ))}
         </div>
       </section>
+
+      <ReviewsSection />
 
       {/* --- CTA SECTION --- */}
       <section className="py-16 sm:py-20 lg:py-24 px-4 sm:px-6">

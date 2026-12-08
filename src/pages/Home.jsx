@@ -10,6 +10,7 @@ import Hero from '../components/Hero';
 import Marquee from '../components/Marquee';
 import ServiceCard from '../components/ServiceCard';
 import RecentWork from '../components/RecentWork';
+import ReviewsSection from '../components/ReviewsSection';
 import Process from '../components/Process';
 import Testimonials from '../components/Testimonials';
 import FAQ from '../components/FAQ';
@@ -124,6 +125,7 @@ const Home = () => {
         </div>
       </section>
 
+      <ReviewsSection />
       <Process />
       <Testimonials />
       <FAQ />

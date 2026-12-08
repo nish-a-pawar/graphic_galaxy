@@ -3,6 +3,7 @@ import { ArrowRight, Sparkles, Layers, ArrowUpRight } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import SEO from "../seo/SEO";
+import { KRISHA_KHAKHRA_CASE_STUDY } from "../constants";
 
 const FEATURED_STORIES = [
   {
@@ -34,6 +35,20 @@ const FEATURED_STORIES = [
     accent: "from-emerald-500/20 to-teal-500/10",
     badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
     bgTone: "bg-[#F8FAFC]",
+  },
+  {
+    id: "krisha-khakhra",
+    title: "Krisha Khakhra",
+    subtitle: "Packaging Design Story",
+    category: "Packaging Design · Food Packaging",
+    summary:
+      "A single master packaging design uses a small flavour-name sticker to tell each flavour apart.",
+    image: KRISHA_KHAKHRA_CASE_STUDY.thumbnailImage,
+    alt: KRISHA_KHAKHRA_CASE_STUDY.thumbnailAlt,
+    url: "/portfolio/khakhra-sticker-design",
+    accent: "from-amber-500/20 to-orange-500/10",
+    badgeColor: "text-orange-400 bg-orange-400/10 border-orange-400/20",
+    bgTone: "bg-[#FAFAF9]",
   },
   
   // {

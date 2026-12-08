@@ -23,6 +23,7 @@ const BlogPost = lazy(() => import("./pages/BlogPost"));
 const EventGraphicDesignInSangli = lazy(() => import("./pages/EventGraphicDesignInSangli"));
 const BusinessCardDesignInSangli = lazy(() => import("./pages/BusinessCardDesignInSangli"));
 const DandobaHillRunDesignStory = lazy(() => import("./pages/DandobaHillRunDesignStory"));
+const KhakhraPackagingDesignStory = lazy(() => import("./pages/KhakhraPackagingDesignStory"));
 const DesignStories = lazy(() => import("./pages/DesignStories"));
 const SajavatStudioStory = lazy(() => import("./pages/design-stories/SajavatStudioStory"));
 const LuckyEggsStory = lazy(() => import("./pages/design-stories/LuckyEggsStory"));
@@ -73,7 +74,7 @@ function App() {
             <Route path="/event-graphic-design-in-sangli" element={<EventGraphicDesignInSangli />} />
             <Route path="/business-card-design-sangli" element={<BusinessCardDesignInSangli />} />
             <Route path="/portfolio/dandoba-hill-run-2026-branding" element={<DandobaHillRunDesignStory />} />
-            <Route path="/case-study/dandoba-hill-run-2026" element={<DandobaHillRunDesignStory />} />
+            <Route path="/portfolio/khakhra-sticker-design" element={<KhakhraPackagingDesignStory />} />
             <Route path="/design-stories" element={<DesignStories />} />
             <Route path="/design-stories/sajavat-studio-brand-identity" element={<SajavatStudioStory />} />
             <Route path="/design-stories/lucky-eggs-logo-design" element={<LuckyEggsStory />} />

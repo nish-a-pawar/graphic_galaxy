@@ -51,6 +51,7 @@ const normalizeProject = (p) => ({
   litImage: p.litImage,
   unlitImage: p.unlitImage,
   caseStudyUrl: p.caseStudyUrl,
+  caseStudyLinkText: p.caseStudyLinkText,
 });
 
 const socialMediaCategories = ["All", "Hospital/Clinic", "Event", "Product", "Offer"];

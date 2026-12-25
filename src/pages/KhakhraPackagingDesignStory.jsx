@@ -148,14 +148,6 @@ const KhakhraPackagingDesignStory = () => {
               <div className="grid md:grid-cols-2 gap-5 mt-6">
                 <figure className="rounded-2xl overflow-hidden bg-[#0B0F14] border border-white/10 p-4">
                   <img
-                    src={story.beforeImage}
-                    alt={story.beforeImageAlt}
-                    loading="lazy"
-                    className="w-full h-64 object-contain"
-                  />
-                </figure>
-                <figure className="rounded-2xl overflow-hidden bg-[#0B0F14] border border-white/10 p-4">
-                  <img
                     src={story.afterImage}
                     alt={story.afterImageAlt}
                     loading="lazy"

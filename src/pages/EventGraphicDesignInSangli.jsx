@@ -1,6 +1,6 @@
 /* eslint-disable react/prop-types */
-import React, { useState, useRef } from "react";
-import { Link } from "react-router-dom";
+import React, { useEffect, useState, useRef } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { motion, useInView } from "framer-motion";
 import {
   Calendar,
@@ -412,8 +412,21 @@ function FAQItem({ q, a, idx }) {
 
 /* ─── Main Page Component ─────────────────────────────────────── */
 const EventGraphicDesignInSangli = () => {
+  const { hash } = useLocation();
   const [activeStoryIndex, setActiveStoryIndex] = useState(0);
   const whatsappUrl = `${WHATSAPP_LINK}&text=Hi%2C%20I%20need%20Event%20Graphic%20Design%20services%20in%20Sangli`;
+
+  useEffect(() => {
+    const storyId = hash.split("/")[1];
+    const storyIndex = eventStories.findIndex((story) => story.id === storyId);
+
+    if (storyIndex === -1) return;
+
+    setActiveStoryIndex(storyIndex);
+    document.getElementById("sports-events")?.scrollIntoView({
+      block: "start",
+    });
+  }, [hash]);
 
   const nextStory = () => {
     setActiveStoryIndex((prev) => (prev + 1) % eventStories.length);

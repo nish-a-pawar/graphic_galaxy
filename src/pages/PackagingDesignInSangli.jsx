@@ -305,14 +305,6 @@ const PackagingDesignInSangli = () => {
         </div>
       </section>
 
-      <p className="container mx-auto px-6 pb-12 text-center text-sm text-gray-400">
-        <Link
-          to="/portfolio/khakhra-sticker-design"
-          className="font-bold text-amber-400 transition-colors hover:text-amber-300 hover:underline"
-        >
-          Krisha Khakhra packaging case study
-        </Link>
-      </p>
 
       <section className="py-8 sm:py-10">
         <div className="container mx-auto px-4 sm:px-6">

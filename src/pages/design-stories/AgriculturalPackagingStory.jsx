@@ -9,8 +9,8 @@ const agriSchema = [
   {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    name: "Agricultural & Cattle Feed Packaging Design Story",
-    headline: "Agricultural / Cattle Feed Packaging Design by Graphic Galaxy",
+    name: "Humigrow GR Fertilizer Packaging Design Story",
+    headline: "Humigrow GR Plant Growth Activator Packaging Design by Graphic Galaxy",
     author: {
       "@type": "LocalBusiness",
       name: "Graphic Galaxy",
@@ -18,7 +18,7 @@ const agriSchema = [
       telephone: "+91 84597 63568",
     },
     description:
-      "Explore how Graphic Galaxy created an impactful agricultural and cattle feed packaging system in Sangli, combining farmer trust, nutrient hierarchy, and retail shelf presence.",
+      "Explore the Humigrow GR plant growth activator packaging designed by Graphic Galaxy in Sangli.",
     image:
       "https://res.cloudinary.com/daxfbjcpc/image/upload/v1776491750/agriSticker_agnikh.webp",
   },
@@ -91,22 +91,22 @@ const AgriculturalPackagingStory = () => {
         <header className="mb-12">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-400/10 border border-teal-400/30 text-teal-400">
-              Packaging Design · Agro & Feed
+              Fertilizer Packaging · Agriculture
             </span>
             <span className="text-white/40 text-xs sm:text-sm font-medium">
-              Industry: Agriculture & Animal Feed · Sangli / Maharashtra
+              Industry: Agriculture & Fertilizer · Sangli / Maharashtra
             </span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.15] mb-8">
-            Agricultural / Cattle Feed Packaging Design
+            Humigrow GR Plant Growth Activator Packaging Design
           </h1>
 
           {/* Large Featured Visual */}
           <div className="rounded-3xl overflow-hidden border border-[#2D3748] bg-[#0E1726] p-6 sm:p-12 flex items-center justify-center shadow-2xl">
             <img
               src="https://res.cloudinary.com/daxfbjcpc/image/upload/v1776491750/agriSticker_agnikh.webp"
-              alt="Agricultural and cattle feed product packaging design by Graphic Galaxy"
+              alt="Humigrow GR plant growth activator 10kg agricultural bucket packaging"
               className="max-h-[460px] w-auto object-contain filter drop-shadow-2xl"
             />
           </div>
@@ -125,10 +125,10 @@ const AgriculturalPackagingStory = () => {
             </div>
             <div className="md:col-span-8 space-y-3 text-white/70 text-base sm:text-lg leading-relaxed font-normal">
               <p>
-                Agricultural and feed manufacturers across Maharashtra face intense competition on crowded agro-agency shelves.
+                Fertilizer manufacturers across Maharashtra face intense competition on crowded agro-agency shelves.
               </p>
               <p>
-                The objective was to engineer a robust 10kg bucket and pouch packaging system that clearly communicates product benefits, statutory FCO approvals, and precise dosage instructions to farmers.
+                The objective was to design a robust 10kg fertilizer bucket label that clearly communicates product benefits, statutory FCO approvals, and precise dosage instructions to farmers.
               </p>
             </div>
           </div>
@@ -210,11 +210,11 @@ const AgriculturalPackagingStory = () => {
               04 · Applications
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-white mt-1">
-              Rigid Buckets & Flexible Pouches
+              Humigrow GR Fertilizer Bucket
             </h2>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-6">
+          <div className="mx-auto max-w-2xl">
             <div className="rounded-2xl overflow-hidden border border-[#2D3748] bg-[#0E141E] flex flex-col justify-between group">
               <div className="h-64 sm:h-72 overflow-hidden bg-black/40 flex items-center justify-center p-4">
                 <img
@@ -229,24 +229,9 @@ const AgriculturalPackagingStory = () => {
                 <span className="text-[11px] text-white/40">Waterproof plastic bucket label engineered for outdoor durability</span>
               </div>
             </div>
-
-            <div className="rounded-2xl overflow-hidden border border-[#2D3748] bg-[#0E141E] flex flex-col justify-between group">
-              <div className="h-64 sm:h-72 overflow-hidden bg-black/40 flex items-center justify-center p-4">
-                <img
-                  src="https://res.cloudinary.com/daxfbjcpc/image/upload/v1776491750/annpurnaPouch_bpptzi.webp"
-                  alt="Agricultural feed and fertilizer pouch packaging design"
-                  loading="lazy"
-                  className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-              <div className="p-4 bg-[#0E141E] border-t border-[#2D3748]">
-                <span className="text-xs font-bold text-white block">Flexible Feed & Agro Pouch</span>
-                <span className="text-[11px] text-white/40">Multi-layer barrier pouch with moisture protection for granular feeds</span>
-              </div>
-            </div>
           </div>
           <p className="mt-4 text-xs sm:text-sm text-white/50 leading-relaxed">
-            The packaging system extends seamlessly across rigid buckets, flexible foil pouches, and transport cartons, maintaining rugged durability and clear shelf distinction in agricultural dealerships.
+            The Humigrow GR fertilizer bucket packaging presents the product information and dosage guidance for farmers.
           </p>
         </section>
 
@@ -254,7 +239,7 @@ const AgriculturalPackagingStory = () => {
         <section className="border-t border-white/10 pt-10">
           <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-[#111827] via-[#111827] to-teal-950/20 border border-[#2D3748] space-y-6">
             <p className="text-lg sm:text-xl text-white/90 font-medium leading-relaxed">
-              Agricultural and cattle feed packaging designed by Graphic Galaxy, Sangli for a consistent and professional brand presence.
+              Humigrow GR plant growth activator packaging designed by Graphic Galaxy, Sangli for a clear and professional brand presence.
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-4 border-t border-white/10">

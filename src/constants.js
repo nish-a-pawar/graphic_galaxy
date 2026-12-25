@@ -1,4 +1,6 @@
 import posterSample from "./assets/images/brochure.jpeg";
+import bookCoverImage from "./assets/images/MTDKBooks.jpeg";
+import bookletMagazineImage from "./assets/images/brochure-realestate.png";
 export const WHATSAPP_LINK =
   "https://wa.me/918459763568?text=Hi, I need design service";
 export const PHONE = "+91 84597 63568";
@@ -369,17 +371,6 @@ export const PACKAGING_PROJECTS = [
     category: "Sticker Design",
     alt: "Food packaging sticker design for product labeling",
   },
-  {
-    id: "s6",
-    image:
-      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
-    title: "Krisha Khakhra Packaging",
-    category: "Sticker Design",
-    alt: "Krisha Khakhra packaging sticker design for food product labeling in Sangli",
-    caseStudyUrl: "/portfolio/khakhra-sticker-design",
-    caseStudyLinkText: "Krisha Khakhra packaging case study",
-  },
-
   {
     id: "s7",
     image:
@@ -1255,10 +1246,6 @@ export const KRISHA_KHAKHRA_CASE_STUDY = {
   ogImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
 
-  beforeImage:
-    "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787209249/food-packaging-sticker-design-near-me_yvvk6t.webp",
-  beforeImageAlt: "Krisha Khakhra packaging before the flavour-name sticker design in Sangli",
-
   afterImage:
     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1787215756/food-product-sticker-design-khakhra-in-sangli_u4dtaj.webp",
   afterImageAlt: "Krisha Khakhra food packaging with a flavour-name sticker in Sangli",
@@ -1611,3 +1598,109 @@ export const DANDOBA_HILL_RUN_CASE_STUDY = {
     },
   ],
 };
+
+export const DESIGN_STORIES = [
+  {
+    id: "sajavat-studio",
+    title: "Sajavat Studio",
+    category: "Logo & Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790852590/Sajavat_Studio_Final_Logo_Full_vwwfdj.jpg",
+    alt: "Sajavat Studio logo and brand identity design by Graphic Galaxy",
+    url: "/design-stories/sajavat-studio-brand-identity",
+  },
+  {
+    id: "lucky-eggs",
+    title: "Lucky Eggs",
+    category: "Logo & Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790852591/Lucky_eggs_logo_kkwmpn.jpg",
+    alt: "Lucky Eggs logo design story by Graphic Galaxy Sangli",
+    url: "/design-stories/lucky-eggs-logo-design",
+  },
+  {
+    id: "agricultural-packaging",
+    title: "Agricultural Packaging",
+    category: "Packaging",
+    image: "https://res.cloudinary.com/daxfbjcpc/image/upload/v1776491750/agriSticker_agnikh.webp",
+    alt: "Humigrow GR plant growth activator 10kg agricultural bucket packaging",
+    url: "/design-stories/agricultural-packaging-design",
+  },
+  {
+    id: "krisha-khakhra",
+    title: "Krisha Khakhra",
+    category: "Packaging",
+    image: KRISHA_KHAKHRA_CASE_STUDY.heroImage,
+    alt: KRISHA_KHAKHRA_CASE_STUDY.heroImageAlt,
+    url: "/portfolio/khakhra-sticker-design",
+  },
+  {
+    id: "s3-duathlon",
+    title: "S3 Duathlon",
+    category: "Event Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1776494014/ChatGPT_Image_Apr_18_2026_12_03_12_PM_ucdhrv.png",
+    alt: "S3 Duathlon Season 4 sports event branding and visual design",
+    url: "/event-graphic-design-in-sangli#sports-events/s3-duathlon-story",
+  },
+  {
+    id: "mtdk-run",
+    title: "MTDK RUN",
+    category: "Event Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1778576272/WhatsApp_Image_2026-04-29_at_2.33.42_PM_hhrvma.jpg",
+    alt: "MTDK RUN running event branding and print collateral",
+    url: "/event-graphic-design-in-sangli#sports-events/mtdk-run-story",
+  },
+  {
+    id: "sangli-marathon",
+    title: "Sangli Marathon",
+    category: "Event Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1781249551/best_social__media_post_design_in_sangli_acxpa8.webp",
+    alt: "Sangli Marathon complete marathon branding and event graphic design",
+    url: "/design-stories/sports-event-branding-sangli",
+  },
+  {
+    id: "s3-cyclothon",
+    title: "S3 Cyclothon",
+    category: "Event Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1776494014/ChatGPT_Image_Apr_18_2026_12_03_12_PM_ucdhrv.png",
+    alt: "S3 Cyclothon and Duathlon sports branding",
+    url: "/design-stories/sports-event-branding-sangli",
+  },
+  {
+    id: "shakti-run",
+    title: "Shakti Run",
+    category: "Event Branding",
+    image:
+      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1792234367/Golden_Shakti_Run_Trophy_on_Marble_m69eia.png",
+    alt: "Shakti Run event trophy design in Sangli",
+    url: "/#portfolio",
+  },
+  {
+    id: "dandoba-hill-run",
+    title: "Dandoba Hill Run",
+    category: "Event Branding",
+    image: DANDOBA_HILL_RUN_CASE_STUDY.heroImage,
+    alt: DANDOBA_HILL_RUN_CASE_STUDY.heroImageAlt,
+    url: "/portfolio/dandoba-hill-run-2026-branding",
+  },
+  {
+    id: "mtdk-summer-holiday-book",
+    title: "MTDK Summer Holiday Book",
+    category: "Book Cover",
+    image: bookCoverImage,
+    alt: "MTDK Summer Holiday Book covers and printed copies",
+    url: "/booklet-magazine-design-sangli",
+  },
+  {
+    id: "booklet-magazine-design",
+    title: "Booklet & Magazine Design",
+    category: "Booklet / Magazine Design",
+    image: bookletMagazineImage,
+    alt: "Premium Magazine Layout",
+    url: "/booklet-magazine-design-sangli",
+  },
+];

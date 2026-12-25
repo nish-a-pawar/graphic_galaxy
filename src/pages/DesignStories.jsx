@@ -1,72 +1,25 @@
-import { Link } from "react-router-dom";
-import { ArrowRight, Sparkles, Layers, ArrowUpRight } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { AnimatePresence, motion } from "framer-motion";
+import { ArrowRight, Sparkles, Layers } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import DesignStoryCard from "../components/DesignStoryCard";
 import SEO from "../seo/SEO";
-import { KRISHA_KHAKHRA_CASE_STUDY } from "../constants";
+import { DESIGN_STORIES } from "../constants";
 
-const FEATURED_STORIES = [
-  {
-    id: "sajavat-studio",
-    title: "Sajavat Studio",
-    subtitle: "Logo & Brand Identity",
-    category: "Brand Identity · Logo Design",
-    summary:
-      "A graceful Devanagari logotype combined with a custom peacock flourish, crafted for a premium gifting and hamper brand in Pune.",
-    image:
-      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790852590/Sajavat_Studio_Final_Logo_Full_vwwfdj.jpg",
-    alt: "Sajavat Studio logo and brand identity design by Graphic Galaxy",
-    url: "/design-stories/sajavat-studio-brand-identity",
-    accent: "from-amber-500/20 to-rose-500/10",
-    badgeColor: "text-amber-400 bg-amber-400/10 border-amber-400/20",
-    bgTone: "bg-[#FAFAF9]", // Clean neutral presentation stage for logo
-  },
-  {
-    id: "lucky-eggs",
-    title: "Lucky Eggs",
-    subtitle: "Logo Design Story",
-    category: "Logo Design · Brand Identity",
-    summary:
-      "Bold, friendly, high-recall poultry brand identity featuring custom rounded typography and a seamlessly integrated rooster mark.",
-    image:
-      "https://res.cloudinary.com/daxfbjcpc/image/upload/v1790852591/Lucky_eggs_logo_kkwmpn.jpg",
-    alt: "Lucky Eggs logo design story by Graphic Galaxy Sangli",
-    url: "/design-stories/lucky-eggs-logo-design",
-    accent: "from-emerald-500/20 to-teal-500/10",
-    badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
-    bgTone: "bg-[#F8FAFC]",
-  },
-  {
-    id: "krisha-khakhra",
-    title: "Krisha Khakhra",
-    subtitle: "Packaging Design Story",
-    category: "Packaging Design · Food Packaging",
-    summary:
-      "A single master packaging design uses a small flavour-name sticker to tell each flavour apart.",
-    image: KRISHA_KHAKHRA_CASE_STUDY.thumbnailImage,
-    alt: KRISHA_KHAKHRA_CASE_STUDY.thumbnailAlt,
-    url: "/portfolio/khakhra-sticker-design",
-    accent: "from-amber-500/20 to-orange-500/10",
-    badgeColor: "text-orange-400 bg-orange-400/10 border-orange-400/20",
-    bgTone: "bg-[#FAFAF9]",
-  },
-  
-  // {
-  //   id: "sports-event-branding",
-  //   title: " S3 Sports Events",
-  //   subtitle: "Sports Event Branding",
-  //   category: "Event Branding · Visual Identity",
-  //   summary:
-  //     "High-octane multi-sport visual system covering start/finish arches, participant bibs, finisher medals, and social campaigns across Sangli.",
-  //   image:
-  //     "https://res.cloudinary.com/daxfbjcpc/image/upload/v1781249551/best_social__media_post_design_in_sangli_acxpa8.webp",
-  //   alt: "Sangli Marathon and S3 sports event branding by Graphic Galaxy",
-  //   url: "/design-stories/sports-event-branding-sangli",
-  //   accent: "from-red-500/20 to-amber-500/10",
-  //   badgeColor: "text-rose-400 bg-rose-400/10 border-rose-400/20",
-  //   bgTone: "bg-[#18181B]",
-  // },
-];
+const categories = [
+  "All",
+  "Logo & Branding",
+  "Packaging",
+  "Book Cover",
+  "Booklet / Magazine Design",
+  "Event Branding",
+].filter(
+  (category) =>
+    category === "All" ||
+    DESIGN_STORIES.some((story) => story.category === category)
+);
 
 const designStoriesSchema = [
   {
@@ -91,13 +44,20 @@ const designStoriesSchema = [
         addressCountry: "IN",
       },
     },
-    hasPart: FEATURED_STORIES.map((story) => ({
-      "@type": "CreativeWork",
-      name: `${story.title} — ${story.subtitle}`,
-      url: `https://graphicgalaxystudio.netlify.app${story.url}`,
-      image: story.image,
-      description: story.summary,
-    })),
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: DESIGN_STORIES.length,
+      itemListElement: DESIGN_STORIES.map((story, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "CreativeWork",
+          name: story.title,
+          url: `https://graphicgalaxystudio.netlify.app${story.url}`,
+          image: story.image,
+        },
+      })),
+    },
   },
   {
     "@context": "https://schema.org",
@@ -120,6 +80,19 @@ const designStoriesSchema = [
 ];
 
 const DesignStories = () => {
+  const location = useLocation();
+  const [active, setActive] = useState("All");
+
+  useEffect(() => {
+    const category = new URLSearchParams(location.search).get("category");
+    setActive(categories.includes(category) ? category : "All");
+  }, [location.search]);
+
+  const filteredStories =
+    active === "All"
+      ? DESIGN_STORIES
+      : DESIGN_STORIES.filter((story) => story.category === active);
+
   return (
     <div className="bg-[#0B0F14] text-[#F9FAFB] min-h-screen font-inter selection:bg-amber-400/30 selection:text-amber-200">
       <SEO
@@ -155,80 +128,56 @@ const DesignStories = () => {
           </p>
         </div>
 
-        {/* 4 Featured Project Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
-          {FEATURED_STORIES.map((story) => (
-            <article
-              key={story.id}
-              className="group bg-[#111827] rounded-3xl border border-[#2D3748] hover:border-amber-400/40 transition-all duration-500 overflow-hidden flex flex-col justify-between shadow-2xl hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
-            >
-              {/* Featured Project Image Card */}
-              <Link
-                to={story.url}
-                className="block relative overflow-hidden"
-                aria-label={`View design story for ${story.title}`}
+        <div className="mb-10 flex flex-wrap justify-center gap-3 px-4">
+          {categories.map((category) => {
+            const isActive = active === category;
+
+            return (
+              <button
+                key={category}
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => setActive(category)}
+                className={`relative rounded-full px-5 py-1 font-bold text-xs transition-colors duration-300 sm:py-2 sm:text-sm ${
+                  isActive
+                    ? "text-black"
+                    : "bg-gray-800 text-white hover:bg-gray-700"
+                }`}
               >
-                <div
-                  className={`w-full aspect-[16/10] sm:aspect-[16/10] ${story.bgTone} p-6 sm:p-8 flex items-center justify-center relative overflow-hidden transition-transform duration-700 group-hover:scale-[1.02]`}
-                >
-                  <img
-                    src={story.image}
-                    alt={story.alt}
-                    loading="lazy"
-                    className="max-h-full max-w-full object-contain filter drop-shadow-md transition-transform duration-500 group-hover:scale-105"
+                {isActive && (
+                  <motion.div
+                    layoutId="activeStoryTab"
+                    className="absolute inset-0 rounded-full bg-amber-400"
+                    initial={false}
+                    transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                    style={{ zIndex: 0 }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
-                </div>
-              </Link>
-
-              {/* Card Body */}
-              <div className="p-6 sm:p-8 flex flex-col flex-grow justify-between gap-6">
-                <div>
-                  <div className="flex items-center justify-between gap-3 mb-3">
-                    <span
-                      className={`px-3 py-1 rounded-full text-xs font-bold border tracking-wide uppercase ${story.badgeColor}`}
-                    >
-                      {story.category}
-                    </span>
-                    <span className="text-white/40 text-xs font-semibold">
-                      Case Study
-                    </span>
-                  </div>
-
-                  <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-2 group-hover:text-amber-400 transition-colors">
-                    <Link to={story.url}>{story.title}</Link>
-                  </h2>
-
-                  <p className="text-white/40 text-sm font-semibold mb-3">
-                    {story.subtitle}
-                  </p>
-
-                  <p className="text-white/70 text-sm sm:text-base font-normal leading-relaxed">
-                    {story.summary}
-                  </p>
-                </div>
-
-                {/* Card CTA */}
-                <div className="pt-4 border-t border-white/5 flex items-center justify-between">
-                  <Link
-                    to={story.url}
-                    className="inline-flex items-center gap-2 text-sm font-bold text-amber-400 group-hover:text-amber-300 transition-colors group-hover:translate-x-1 duration-300"
-                  >
-                    <span>View Design Story</span>
-                    <ArrowRight size={16} />
-                  </Link>
-                  <Link
-                    to={story.url}
-                    className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 group-hover:bg-amber-400 group-hover:border-amber-400 group-hover:text-[#0B0F14] transition-all duration-300"
-                    aria-label={`Open ${story.title} story`}
-                  >
-                    <ArrowUpRight size={18} />
-                  </Link>
-                </div>
-              </div>
-            </article>
-          ))}
+                )}
+                <span className="relative z-10">{category}</span>
+              </button>
+            );
+          })}
         </div>
+
+        <section
+          id="design-stories-grid"
+          className="scroll-mt-24 min-h-[500px] pb-16"
+        >
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={active}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ duration: 0.3 }}
+              className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+            >
+              {filteredStories.map((story) => (
+                <DesignStoryCard key={story.id} {...story} />
+              ))}
+            </motion.div>
+          </AnimatePresence>
+        </section>
 
         {/* Minimal Bottom Bridge to Full Portfolio */}
         <section className="mt-20 pt-12 border-t border-[#2D3748]/60 flex flex-col sm:flex-row items-center justify-between gap-6">
